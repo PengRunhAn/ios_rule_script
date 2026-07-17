@@ -1,0 +1,13 @@
+{
+    "version":  1,
+    "rules":  [
+                  {
+                      "domain":  [
+                                     "bybit.eu"
+                                 ],
+                      "domain_suffix":  [
+                                            "bybit.eu"
+                                        ]
+                  }
+              ]
+}
