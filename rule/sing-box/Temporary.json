@@ -3,10 +3,10 @@
     "rules":  [
                   {
                       "domain":  [
-                                     ""
+                                     "nodeseek.com"
                                  ],
                       "domain_suffix":  [
-                                            ""
+                                            "nodeseek.com"
                                         ]
                   }
               ]
