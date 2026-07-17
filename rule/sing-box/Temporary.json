@@ -3,10 +3,10 @@
     "rules":  [
                   {
                       "domain":  [
-                                     "bybit.eu"
+                                     "bybit"
                                  ],
                       "domain_suffix":  [
-                                            "bybit.eu"
+                                            "bybit"
                                         ]
                   }
               ]
