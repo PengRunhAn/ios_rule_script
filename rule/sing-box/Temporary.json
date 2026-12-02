@@ -1,13 +1,10 @@
 {
-    "version":  1,
-    "rules":  [
-                  {
-                      "domain":  [
-                                     "nodeseek.com"
-                                 ],
-                      "domain_suffix":  [
-                                            "nodeseek.com"
-                                        ]
-                  }
-              ]
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "nodeseek.com"
+      ]
+    }
+  ]
 }

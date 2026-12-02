@@ -4,16 +4,25 @@
     {
       "domain_suffix": [
         "anthropic.com",
+        "ant.dev",
         "claude.ai",
         "claude.com",
+        "claude.app",
         "clau.de",
+        "cla.ai",
         "claudemcpclient.com",
         "claudemcpcontent.com",
         "claudeusercontent.com",
         "sentry.io",
         "statsigapi.net",
+        "datadoghq.com",
+        "siftscience.com",
         "intercom.io",
-        "intercomcdn.com"
+        "intercomcdn.com",
+        "intercomassets.com",
+        "intercom-messenger.com",
+        "hcaptcha.com",
+        "stripe.com"
       ],
       "domain": [
         "servd-anthropic-website.b-cdn.net",
